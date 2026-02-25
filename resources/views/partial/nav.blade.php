@@ -21,7 +21,13 @@
                     <a class="nav-link" href="/info">Info</a>
                 </li>
                 <li class="nav-item">
-                    <a class="nav-link" href="/prodacts">proudacts</a>
+                    <a class="nav-link" href="/prodacts">Produits</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="/produits/create">Ajouter Produit</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="/etudiants/create">Ajouter Étudiant</a>
                 </li>
             </ul>
         </div>

@@ -64,4 +64,20 @@ class ProductController extends Controller
 
         return view('product-show', compact('product'));
     }
+
+    public function create()
+    {
+        return view('produit-create');
+    }
+
+    public function store(Request $request)
+    {
+        $request->validate([
+            'title'       => 'required|string|min:3',
+            'price'       => 'required|numeric|min:0',
+            'description' => 'required|string|min:10',
+        ]);
+
+        return redirect('/produits/create')->with('success', 'Produit ajouté avec succès !');
+    }
 }

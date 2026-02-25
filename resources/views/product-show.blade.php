@@ -5,6 +5,9 @@
 @endsection
 
 @section('main')
+ <x-alert type="danger">
+         {{ $product['title'] }}
+    </x-alert>
 
 <div class="container mt-4 d-flex justify-content-center">
     <div class="card" style="width: 22rem;">
